@@ -1,0 +1,21 @@
+version: 2
+snapshots:
+  - name: PolicyEventHistory
+    relation: source('research', 'PolicyEvent')
+    description: History of edits to policy event records. The first run stores a baseline; later runs add a version only when tracked fields change.
+    config:
+      unique_key: event_id
+      strategy: check
+      check_cols:
+        - source_record_id
+        - title
+        - topic
+        - document_type
+        - event_date
+        - earliest_signal_date
+        - effective_date
+        - end_date_inclusive
+        - india_relevance
+        - source_verified
+        - source_id
+        - notes

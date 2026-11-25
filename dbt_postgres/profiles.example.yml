@@ -1,0 +1,13 @@
+grad_research_postgres:
+  target: aws
+  outputs:
+    aws:
+      type: postgres
+      host: "{{ env_var('PGHOST') }}"
+      port: 5432
+      user: "{{ env_var('PGUSER') }}"
+      password: "{{ env_var('DBT_ENV_SECRET_PGPASSWORD') }}"
+      dbname: grad_research
+      schema: dbt
+      threads: 2
+      sslmode: require

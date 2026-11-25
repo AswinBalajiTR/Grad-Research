@@ -1,0 +1,22 @@
+version: 2
+models:
+  - name: PolicyEventDiscussion
+    description: One row per candidate or verified policy event, with reviewed comment counts. Date overlap alone does not establish a policy effect.
+    columns:
+      - name: event_id
+        data_tests: [not_null, unique]
+  - name: InstitutionEnrollmentDetail
+    description: One source-linked enrollment observation per row. Academic level, scope, measure and period must be retained when comparing counts.
+    columns:
+      - name: observation_id
+        data_tests: [not_null, unique]
+  - name: H1BFilingByMonthState
+    description: Monthly DOL labor condition application counts by worksite state and case status. These are neither H-1B petitions nor visa grants.
+    columns:
+      - name: lca_cases
+        data_tests: [not_null]
+  - name: EconomicIndicatorObservation
+    description: One economic indicator observation per row, with explicit unit, geography or institution, period grain and source URL.
+    columns:
+      - name: observation_id
+        data_tests: [not_null, unique]

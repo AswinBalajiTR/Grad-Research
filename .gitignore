@@ -20,3 +20,15 @@ venv/
 /data/university/interim/intake_observations.csv
 /notebooks
 /data/raw
+
+# Local databases, PostgreSQL cluster files, and generated dbt output.
+*.sqlite
+*.sqlite3
+*.dump
+/postgres/data/
+/dbt_postgres/target/
+/dbt_postgres/logs/
+/dbt_postgres/dbt_packages/
+/dbt_postgres/profiles.yml
+**/.env
+/.worktrees/

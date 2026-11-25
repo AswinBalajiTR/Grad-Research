@@ -1,0 +1,32 @@
+version: 2
+sources:
+  - name: research
+    description: Source tables populated from the verified research data and the local DOL LCA export.
+    schema: research
+    tables:
+      - name: PolicyEvent
+        identifier: policy_event
+        columns:
+          - name: event_id
+            data_tests: [not_null, unique]
+      - name: EventCommentLabel
+        identifier: event_comment_label
+      - name: Calendar
+        identifier: time_period
+      - name: Institution
+        identifier: institution
+      - name: InstitutionEnrollment
+        identifier: institution_enrollment
+      - name: SourceDataset
+        identifier: source_dataset
+      - name: H1BFiling
+        identifier: h1b_lca
+        columns:
+          - name: case_number
+            data_tests: [not_null, unique]
+      - name: IndicatorObservation
+        identifier: indicator_observation
+      - name: IndicatorMeasure
+        identifier: indicator_measure
+      - name: Location
+        identifier: geo_unit
