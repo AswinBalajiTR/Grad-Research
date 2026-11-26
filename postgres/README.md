@@ -9,5 +9,3 @@ file first; the backup contains both the schema and data.
 `migrate_sqlite.py` documents the one-time import from the local SQLite source
 to PostgreSQL. Its Homebrew client path and default local connection are Mac
 specific; it is not an AWS deployment script.
-
-See [`../db/AWS_HANDOFF.md`](../db/AWS_HANDOFF.md) for the AWS sequence.

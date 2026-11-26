@@ -9,4 +9,4 @@ H-1B records.
 `../postgres/schema_postgres.sql` is an export of the actual PostgreSQL table
 definitions, including the dbt tables and snapshot. For AWS, restore the
 separately transferred `pg_dump` archive into an empty PostgreSQL database;
-the archive contains both definitions and rows. See `../db/AWS_HANDOFF.md`.
+the archive contains both definitions and rows.

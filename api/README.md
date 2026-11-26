@@ -18,5 +18,4 @@ Open <http://127.0.0.1:8000/docs>. Useful endpoints include `/health`,
 
 For AWS App Runner, select the `database` branch and `api` source directory,
 then use `apprunner.yaml`. Set `DATABASE_URL` through AWS Secrets Manager and
-allow the App Runner VPC connector to reach the private RDS instance. See
-[`../db/AWS_HANDOFF.md`](../db/AWS_HANDOFF.md) for the full sequence.
+allow the App Runner VPC connector to reach the private RDS instance.
